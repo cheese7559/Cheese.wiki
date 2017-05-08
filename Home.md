@@ -1,17 +1,15 @@
--------------
-# 프로젝트
-## 커밋
-### 커밋 시기
-커밋은 언제하는지 적어봅시다.
-### 커밋 메시지 컨벤션
-## 브랜칭
-브랜칭은 언떻게 할까요
-# 위키
-## 위키 사용법
-위키를 작성할 대 지켜야 할 규칙을 적어봅시다.
-### 용어 목록
-* 용어1
-* 용어2
-  *용어2-1
-# 문서 링크
-[Test] (https://github.com/cheese7559/Cheese)
+# Open Source Software Project
+## 
+*
+*
+*
+## 
+*
+*
+*
+# 문서링크
+[Capture] (https://github.com/cheese7559/Cheese)
+
+[서버] (https://github.com/cheese7559/Cheese/wiki/미생성)
+
+[클라이언트] (https://github.com/cheese7559/Cheese/wiki/미생성2)
