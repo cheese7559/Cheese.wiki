@@ -21,7 +21,7 @@
    * 소프트웨어를 누구라도 무상으로 제한 없이 취급해도 되지만, 저작권 표시 및 이 허가 표시를 소프트웨어의 모든 복제물 또는 중요한 부분에 기재해야 한다.
    * 저자 또는 저작권자는 소프트웨어에 관해서 아무런 책임을 지지 않는다.
 ![MIT License](http://i63.tinypic.com/9lhn5d.png)
-### Apache
+### Apache 2.0
 
    * "Apache"라는 이름에 대한 상표권을 침해하지 않아야 한다.
    * 소프트웨어를 배포하는 경우 저작권 표시, 보증책임이 없다는 내용을 표시를 의무적으로 해야한다.
@@ -30,6 +30,7 @@
    * BSD 라이선스와 비슷하여 소스코드 공개 등의 의무가 발생하지 않는다.
 ![Apache License](http://i63.tinypic.com/142786g.png)
 
+[Apache 2.0 Lisence 자세히] (https://github.com/cheese7559/Cheese/wiki/Apache2.0Lisence)
 # 문서링크
 
 [Capture] (https://github.com/cheese7559/Cheese)
