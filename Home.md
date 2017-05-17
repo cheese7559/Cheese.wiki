@@ -20,6 +20,6 @@
 
 [Home](https://github.com/cheese7559/Cheese/wiki/Home)
 
-[서버](https://github.com/cheese7559/Cheese/wiki/서버)
+[서버](https://github.com/cheese7559/Cheese/wiki/Server)
 
-[클라이언트](https://github.com/cheese7559/Cheese/wiki/클라이언트)
+[클라이언트](https://github.com/cheese7559/Cheese/wiki/Client)
