@@ -9,4 +9,6 @@
 ![Apache License](http://i63.tinypic.com/142786g.png)
 =============================================================
 # 목록
-  [Home](https://github.com/cheese7559/Cheese/wiki/Home)
+* [Home](https://github.com/cheese7559/Cheese/wiki/Home)
+* [MIT License](https://github.com/cheese7559/Cheese/wiki/MITLicense)
+* [Apache 2.0 License](https://github.com/cheese7559/Cheese/wiki/Apache2.0License)
