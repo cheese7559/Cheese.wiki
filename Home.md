@@ -3,8 +3,9 @@
 *
 *
 *
-## 
-*
+## 라이선스
+* MIT
+* Apache
 # 문서링크
 [Capture] (https://github.com/cheese7559/Cheese)
 
