@@ -16,10 +16,10 @@
    ### [Apache 2.0 License](https://github.com/cheese7559/Cheese/wiki/Apache2.0License)
 
 
-# 문서링크
+# 목록
 
 [Home](https://github.com/cheese7559/Cheese/wiki/Home)
 
-[서버](https://github.com/cheese7559/Cheese/wiki/Server)
+[Server](https://github.com/cheese7559/Cheese/wiki/Server)
 
-[클라이언트](https://github.com/cheese7559/Cheese/wiki/Client)
+[Client](https://github.com/cheese7559/Cheese/wiki/Client)
