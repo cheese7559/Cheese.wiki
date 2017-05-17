@@ -30,7 +30,7 @@
    * BSD 라이선스와 비슷하여 소스코드 공개 등의 의무가 발생하지 않는다.
 ![Apache License](http://i63.tinypic.com/142786g.png)
 
-[Apache 2.0 Lisence 자세히] (https://github.com/cheese7559/Cheese/wiki/Apache2.0Lisence)
+[Apache 2.0 Lisence 자세히] (https://github.com/cheese7559/Cheese/wiki/Apache2.0License)
 # 문서링크
 
 [Capture] (https://github.com/cheese7559/Cheese)
