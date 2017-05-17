@@ -10,4 +10,11 @@
 ![MIT License](http://i63.tinypic.com/9lhn5d.png)
 
 # 목록
+
 * [Home](https://github.com/cheese7559/Cheese/wiki/Home)
+
+* [Server](https://github.com/cheese7559/Cheese/wiki/Server)
+
+* [Client](https://github.com/cheese7559/Cheese/wiki/Client)
+
+* [Apache 2.0 License](https://github.com/cheese7559/Cheese/wiki/Apache2.0License)
