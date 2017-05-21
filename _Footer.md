@@ -1,1 +1,1 @@
-[[Home]] [[Server]] [[Client]] [[Apache2.0License]] [[MITLicense]]
+[[Home]]/[[Server]]/[[Client]]/[[Apache2.0License]]/[[MITLicense]]
