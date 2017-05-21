@@ -1,4 +1,3 @@
-# ScreenCaptureNServer
 ## 함께한 프로젝트 #1
    * JaeMin Choi
    * KyuJin Lee
