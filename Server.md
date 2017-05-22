@@ -4,9 +4,9 @@
 * Select Server
 
 ## 기능 
-* [소켓 라이브러리] (#chapter-1)
-* [파일 삭제 큐와 쓰레드] (#chapter-2)
-* [파일 저장, URL 전송] (#chapter-3)
+   * [소켓 라이브러리](#chapter-1)
+   * [파일 삭제 큐와 쓰레드](#chapter-2)
+   * [파일 저장, URL 전송](#chapter-3)
 ## 
 ### 소켓 라이브러리 <a id="chapter-1"></a>
 
